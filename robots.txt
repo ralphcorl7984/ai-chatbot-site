@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://tensile-pier-517110-d9.web.app/sitemap.xml
+Sitemap: https://ralphcorl7984.github.io/ai-chatbot-site/sitemap.xml
